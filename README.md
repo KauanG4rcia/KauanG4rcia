@@ -3,6 +3,11 @@
 - 💻 Focado em Python, HTML e CSS
 - 🚀 Preparando-se para o mercado de tecnologia
 - ☎️ Contato: kauan081107@gmail.com
+
+- ## Como me encontrar
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-thebadge&logo=linkedin&logoColor=white)](https://linkedin.com/in/https:/in/kauan-garcia-65423b3b7/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-thebadge&logo=gmail&logoColor=white)](mailto:kauan081107@gmail.com) 
+
 <!--
 **KauanG4rcia/KauanG4rcia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
