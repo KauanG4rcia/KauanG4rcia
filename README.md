@@ -21,7 +21,7 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
 
 
 
-*“Todo dia aprenda algo novo.”*
+✨*“Todo dia me aprimorando e aprendendo algo novo.”* ✨
 <!--
 **KauanG4rcia/KauanG4rcia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
