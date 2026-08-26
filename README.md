@@ -21,7 +21,7 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
 
 
 
-*“Sempre aprendendo e evoluindo como desenvolvedor.”*
+*“Todo dia aprenda algo novo.”*
 <!--
 **KauanG4rcia/KauanG4rcia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
