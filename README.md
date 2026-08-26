@@ -1,12 +1,10 @@
-## Bem vindos, eu sou o Kauan Garcia 👋
-- 🧑‍🎓 Estudante de Desenvolvimento de Sistemas
-- 💻 Focado em Python, HTML e CSS
-- 🚀 Preparando-se para o mercado de tecnologia
-- ☎️ Contato: kauan081107@gmail.com
+**Bem vindos, eu sou o Kauan Garcia 👋**
 
-- ## Como me encontrar
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-thebadge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kauan-garcia-65423b3b7/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-thebadge&logo=gmail&logoColor=white)](mailto:kauan081107@gmail.com) 
+**Estudante de Desenvolvimento de Sistemas | Focado em Python, HTML e CSS | 🚀 Preparando-se para o mercado de tecnologia**
+---
+## Sobre mim
+- 🧑‍🎓 Cursando: **"Técnico em Desenvolvimento de Sistemas"**
+- 💠 Interesse especial em **projetos web** e **desenvolvimento front-end**
 
 - ## Linguagens que estudo: 
 <div style="display: inline_block"><br>
@@ -16,8 +14,14 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.s
 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"> 
 <img align="center" alt="CSS" height="40" width="40"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"> 
+ 
+- ## Como me encontrar
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-thebadge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kauan-garcia-65423b3b7/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-thebadge&logo=gmail&logoColor=white)](mailto:kauan081107@gmail.com) 
 
 
+
+*“Sempre aprendendo e evoluindo como desenvolvedor.”*
 <!--
 **KauanG4rcia/KauanG4rcia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
